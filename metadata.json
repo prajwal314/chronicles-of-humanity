@@ -1,0 +1,6 @@
+{
+  "name": "Archivists of Bharat",
+  "description": "An interactive digital scholarly archive of ancient to modern Indian history, featuring historical encyclopedias, canonical scroll indices, and grand chronological timelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
